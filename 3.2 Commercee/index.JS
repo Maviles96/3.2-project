@@ -72,7 +72,7 @@ function getBooks() {
     {
         id:1,
         title: "Crack the Coding Interview",
-        url: "Cracking the coding.jpg",
+        url: "./assets/Cracking the coding.jpg",
         originalPrice: 49.95,
         salePrice: 14.95,
         rating: 4.5,
@@ -80,7 +80,7 @@ function getBooks() {
     {
      id:2,
         title: "atomic Habits",
-        url: "",
+        url: "./assets/AtomicHabits.jpg",
         originalPrice: 39,
         salePrice: null,
         rating: 5,   
@@ -88,7 +88,7 @@ function getBooks() {
     {
     id:3,
         title: "deep work",
-        url: "",
+        url: "./assets/Deepwork.png",
         originalPrice: 29,
         salePrice: 12,
         rating: 5,
@@ -96,7 +96,7 @@ function getBooks() {
     {
         id:4,
         title: "The 10X Rule",
-        url: "",
+        url: "./assets/The 10X Rule.jpg",
         originalPrice: 44,
         salePrice: 19,
         rating: 4.5,
@@ -104,7 +104,7 @@ function getBooks() {
     {
         id:5,
         title: "Be Obsesssed Or Be Average",
-        url: "",
+        url: "./assets/Be obsessed or be average.jpg",
         originalPrice: 32,
         salePrice: 17,
         rating: 4,
@@ -112,7 +112,7 @@ function getBooks() {
     {
         id:6,
         title: "Rich Dad Poor Dad",
-        url: "",
+        url: "./assets/Rich Dad Poor Dad.jpg",
         originalPrice: 70,
         salePrice: 12.5,
         rating: 5,
@@ -120,7 +120,7 @@ function getBooks() {
     {
         id:7,
         title: "CashFlow Quadrant",
-        url: "",
+        url: "./assets/CahsFlow.jpg",
         originalPrice: 11,
         salePrice: 10,
         rating: 4,
@@ -128,7 +128,7 @@ function getBooks() {
     {
         id:8,
         title: "48 Laws of Power",
-        url: "",
+        url: "./assets/Power.jpg",
         originalPrice: 38,
         salePrice: 17.95,
         rating: 4.5,
@@ -136,7 +136,7 @@ function getBooks() {
     {
         id:9,
         title: "The 5 Second Rule",
-        url: "",
+        url: "./assets/The 5 second rule.jpg",
         originalPrice: 35,
         salePrice: null,
         rating: 2,
@@ -144,7 +144,7 @@ function getBooks() {
     {
         id:10,
         title: "Your Next Five Moves",
-        url: "",
+        url: "./assets/Nextfivemoves.jpg",
         originalPrice: 40,
         salePrice: null,
         rating: 4,
@@ -152,7 +152,7 @@ function getBooks() {
     {
         id:11,
         title: "Mastery",
-        url: "",
+        url: "./assets/Mastery.jpg",
         originalPrice: 30,
         salePrice: null,
         rating: 4.5,

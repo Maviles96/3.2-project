@@ -1,6 +1,14 @@
-function renderBooks() {
+let books;
+
+async function renderBooks(filter) {
     const booksWrapper = document.querySelector('.books');
-    const books = getBooks();
+
+    booksWrapper.classList += ' books__loading'
+
+    if(!books) {
+     books = await getBooks();
+    }
+    booksWrapper.classList.remove('books__loading')
 
     if (filter === 'LOW_TO_HIGH') {
         books.sort((a, b) => (a.salePrice || a.originalPrice) - (b.salePrice || b.originalPrice));
@@ -56,3 +64,100 @@ function filterBooks(event) {
 setTimeout(() => {
     renderBooks();
 });
+
+function getBooks() {
+  new Promise((resolve) => {
+    setTimeout(() => {
+        resolve([
+    {
+        id:1,
+        title: "Crack the Coding Interview",
+        url: "Cracking the coding.jpg",
+        originalPrice: 49.95,
+        salePrice: 14.95,
+        rating: 4.5,
+    },
+    {
+     id:2,
+        title: "atomic Habits",
+        url: "",
+        originalPrice: 39,
+        salePrice: null,
+        rating: 5,   
+    },
+    {
+    id:3,
+        title: "deep work",
+        url: "",
+        originalPrice: 29,
+        salePrice: 12,
+        rating: 5,
+    },
+    {
+        id:4,
+        title: "The 10X Rule",
+        url: "",
+        originalPrice: 44,
+        salePrice: 19,
+        rating: 4.5,
+    },
+    {
+        id:5,
+        title: "Be Obsesssed Or Be Average",
+        url: "",
+        originalPrice: 32,
+        salePrice: 17,
+        rating: 4,
+    },
+    {
+        id:6,
+        title: "Rich Dad Poor Dad",
+        url: "",
+        originalPrice: 70,
+        salePrice: 12.5,
+        rating: 5,
+    },
+    {
+        id:7,
+        title: "CashFlow Quadrant",
+        url: "",
+        originalPrice: 11,
+        salePrice: 10,
+        rating: 4,
+    },
+    {
+        id:8,
+        title: "48 Laws of Power",
+        url: "",
+        originalPrice: 38,
+        salePrice: 17.95,
+        rating: 4.5,
+    },
+    {
+        id:9,
+        title: "The 5 Second Rule",
+        url: "",
+        originalPrice: 35,
+        salePrice: null,
+        rating: 2,
+    },
+    {
+        id:10,
+        title: "Your Next Five Moves",
+        url: "",
+        originalPrice: 40,
+        salePrice: null,
+        rating: 4,
+    },
+    {
+        id:11,
+        title: "Mastery",
+        url: "",
+        originalPrice: 30,
+        salePrice: null,
+        rating: 4.5,
+    },
+]);
+  }, 1000);
+});
+}

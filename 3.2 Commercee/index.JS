@@ -31,13 +31,13 @@ async function renderBooks(filter) {
    ${ratingsHTML(book.rating)}
    </div>
    <div class="book__price">
-   ${priceHTML(book.originalPrice, booksalePrice)}
+   ${priceHTML(book.originalPrice, book.salePrice)}
    </div>
       </div>`
 })
 .join("");
 
-    booksWrapper.InnerHtml = booksHtml; 
+    booksWrapper.innerHtml = booksHtml; 
 }
 
 function priceHTML(originalPrice, salePrice) {
@@ -66,7 +66,7 @@ setTimeout(() => {
 });
 
 function getBooks() {
-  new Promise((resolve) => {
+   return new Promise((resolve) => {
     setTimeout(() => {
         resolve([
     {
